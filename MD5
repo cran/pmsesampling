@@ -1,0 +1,11 @@
+300765da4cd4c880cbb3b285c609b400 *DESCRIPTION
+ece434fb07e7acc58c270932e7c2fc9c *LICENSE
+714c9fa586f77b2319b19043c9c45d8b *NAMESPACE
+65d4e6eccbaf65e8ba5efcf7875277ef *R/pmseSampling-package.R
+fcedf96ffb2ae97f7b9f6965e34b1182 *R/pmse_samplesize.R
+d6187addb300306e2ea651a9ed2ce093 *R/utils.R
+96ea72c0db45f9e8981eb404be787cef *man/pmse_samplesize.Rd
+697620db7a9a84c354e3784bcfd1f4dd *man/pmsesampling-package.Rd
+6b199a22fae8bb6398094f2f7385b7dc *tests/testthat/test-gen_PMSE_samplesize.R
+2d699dfc723ac9077a9d201eef892c64 *tests/testthat/test-pmse_samplesize.R
+441f139edf73cf01aa0b60a2019ad77c *tests/testthat/testdata/SIGMA.txt
